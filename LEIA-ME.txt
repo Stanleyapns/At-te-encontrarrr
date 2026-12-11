@@ -1,0 +1,11 @@
+ATÉ TE ENCONTRAR — EDIÇÃO 05 · ECOS DA FLORESTA
+
+PUBLICAÇÃO: extraia todos os arquivos na pasta do jogo no GitHub Pages. Substitua index.html, style.css, story.js, art.js, game.js, manifest.webmanifest e a pasta assets. O preview.js antigo não é necessário. Não publique o ZIP fechado. A versão dos scripts mudou para v=5.
+
+COMANDOS: teclado WASD/setas, E interagir, Shift correr, J diário, Esc pausa. Celular: horizontal, botões virtuais. Para o modo imersivo no Safari, adicione à tela inicial. Toque em Ativar som ou Nova história para desbloquear áudio.
+
+COMBATE: escolha uma ação por integrante ativo (Tata + até 3 companheiros). Depois todas as ações são executadas e o inimigo responde. O Diário permite trocar os companheiros ativos. Habilidades gastam energia, defesa recupera energia, infusões são limitadas por batalha. Os guardiões usam golpes direcionados, carregados e em área. O capturador preto genérico foi removido; derrotas nos combates ainda levam ao checkpoint.
+
+Conteúdo mantido: 7 regiões, 21 enigmas, 7 guardiões, criaturas recrutáveis, salvamento, prólogo e epílogo. Áudio sintetizado original por ambiente. A cena final é animada em tempo real com desenhos articulados, não uma animação desenhada quadro a quadro. PvP online não implementado.
+
+Testes de desenvolvimento: Chromium com dimensões desktop e celular, scripts incorporados no ambiente de teste por restrição de rede, posições controladas. Não houve teste em aparelho iOS físico ou publicação real. Não foi medido o tempo de uma partida humana completa.
